@@ -14,21 +14,21 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs>
-<pattern id="grid" x="16" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#e8b854" stroke-opacity=".06"/></pattern>
+<pattern id="grid" x="16" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#79c0ff" stroke-opacity=".06"/></pattern>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
 <filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
 </defs>
-<path d="M160 -40V120" fill="none" stroke="#e8b854" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<path d="M160 -40V120" fill="none" stroke="#79c0ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
 <rect x="0" y="0" width="160" height="80" fill="#03040a"/>
 <rect x="0" y="0" width="160" height="80" fill="url(#grid)"/>
 <g class="ln" style="animation-delay:0.57s">
 <path d="M0 12H112L124 24V68H0Z" fill="#e8b854" fill-opacity=".05"/>
-<path d="M0 12H112L124 24V68H0Z" fill="none" stroke="#e8b854" stroke-opacity=".55"/>
-<path d="M112 12L124 24" stroke="#e8b854" stroke-width="2"/>
+<path d="M0 12H112L124 24V68H0Z" fill="none" stroke="#79c0ff" stroke-opacity=".55"/>
+<path d="M112 12L124 24" stroke="#79c0ff" stroke-width="2"/>
 <g filter="url(#g)" opacity=".5"><text x="12" y="37" class="cy" font-weight="700" style="font-size:14px">↗</text></g>
 <text x="12" y="37" class="cy" font-weight="700" style="font-size:14px">↗</text>
 <text x="38" y="37" font-weight="700" class="cy" style="font-size:13px">Projects</text>
 <text x="12" y="58" class="dim" style="font-size:10px">Browse my work</text>
 </g>
-<path d="M160 0V80" fill="none" stroke="#e8b854" stroke-width="1.2"/>
+<path d="M160 0V80" fill="none" stroke="#79c0ff" stroke-width="1.2"/>
 </svg>

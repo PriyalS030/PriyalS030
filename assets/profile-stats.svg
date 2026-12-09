@@ -4,13 +4,13 @@
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.dim{fill:#8b949e}.fg{fill:#c9d1d9}.gold{fill:#e8b854}.green{fill:#3fb950}.cyan{fill:#79c0ff}.fade{animation:fade .5s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#e8b854" stroke-opacity=".06"/></pattern></defs>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#79c0ff" stroke-opacity=".06"/></pattern></defs>
 <rect x="16" y="0" width="848" height="220" fill="#03040a"/><rect x="16" y="0" width="848" height="220" fill="url(#grid)"/>
 <text x="52" y="40" class="gold" font-size="19" font-weight="700">~/focus</text><text x="828" y="40" class="dim" text-anchor="end" font-size="12">// BUILDING WITH DATA</text>
-<line x1="52" y1="55" x2="828" y2="55" stroke="#e8b854" stroke-opacity=".45"/>
-<g class="fade" style="animation-delay:.1s"><path d="M52 78h232v104H52z" fill="#e8b854" fill-opacity=".04" stroke="#e8b854" stroke-opacity=".4"/><path d="M52 90V78h12" fill="none" stroke="#e8b854" stroke-width="2"/><text x="72" y="112" class="gold" font-size="13" font-weight="700">DATA ANALYTICS</text><text x="72" y="140" class="fg" font-size="12">Python · Pandas · Power BI</text><text x="72" y="162" class="dim" font-size="11">cleaning / exploration / insight</text></g>
+<line x1="52" y1="55" x2="828" y2="55" stroke="#79c0ff" stroke-opacity=".45"/>
+<g class="fade" style="animation-delay:.1s"><path d="M52 78h232v104H52z" fill="#e8b854" fill-opacity=".04" stroke="#79c0ff" stroke-opacity=".4"/><path d="M52 90V78h12" fill="none" stroke="#79c0ff" stroke-width="2"/><text x="72" y="112" class="gold" font-size="13" font-weight="700">DATA ANALYTICS</text><text x="72" y="140" class="fg" font-size="12">Python · Pandas · Power BI</text><text x="72" y="162" class="dim" font-size="11">cleaning / exploration / insight</text></g>
 <g class="fade" style="animation-delay:.2s"><path d="M324 78h232v104H324z" fill="#3fb950" fill-opacity=".035" stroke="#3fb950" stroke-opacity=".45"/><path d="M324 90V78h12" fill="none" stroke="#3fb950" stroke-width="2"/><text x="344" y="112" class="green" font-size="13" font-weight="700">MACHINE LEARNING</text><text x="344" y="140" class="fg" font-size="12">scikit-learn · Random Forest</text><text x="344" y="162" class="dim" font-size="11">evaluation / interpretation</text></g>
 <g class="fade" style="animation-delay:.3s"><path d="M596 78h232v104H596z" fill="#79c0ff" fill-opacity=".035" stroke="#79c0ff" stroke-opacity=".45"/><path d="M596 90V78h12" fill="none" stroke="#79c0ff" stroke-width="2"/><text x="616" y="112" class="cyan" font-size="13" font-weight="700">AI APPLICATIONS</text><text x="616" y="140" class="fg" font-size="12">Flask · Groq API · LLM guidance</text><text x="616" y="162" class="dim" font-size="11">useful, responsible prototypes</text></g>
 <text x="52" y="204" class="dim" font-size="11"><tspan class="green">$</tspan> turning practical questions into working projects</text>
-<path d="M16 0V220M864 0V220" fill="none" stroke="#e8b854" stroke-opacity=".65"/>
+<path d="M16 0V220M864 0V220" fill="none" stroke="#79c0ff" stroke-opacity=".65"/>
 </svg>
