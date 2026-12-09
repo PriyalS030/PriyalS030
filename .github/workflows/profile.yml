@@ -12,11 +12,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - name: Generate 3D contribution graph
         uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: PriyalS030
+      - name: Apply profile colors
+        run: python scripts/theme_profile_svg.py profile-3d-contrib/profile-green-animate.svg
       - name: Commit generated graph
         run: |
           git config user.name github-actions
