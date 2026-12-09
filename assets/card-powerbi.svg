@@ -2,7 +2,7 @@
 <title id="title">FMCG Power BI Dashboard</title>
 <desc id="description">An interactive dashboard for exploring revenue, transactions, products, locations, and payment trends.</desc>
 <style>
-text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.fg{fill:#c9d1d9}.dim{fill:#8b949e}.gold{fill:#e8b854}.pink{fill:#ff7eb6}.fade{animation:fade .45s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.fg{fill:#c9d1d9}.dim{fill:#8b949e}.gold{fill:#79c0ff}.pink{fill:#ff7eb6}.fade{animation:fade .45s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ff7eb6" stroke-opacity=".06"/></pattern></defs>
 <rect x="8" y="0" width="424" height="200" fill="#03040a"/><rect x="8" y="0" width="424" height="200" fill="url(#grid)"/>

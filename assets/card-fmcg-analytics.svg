@@ -2,7 +2,7 @@
 <title id="title">FMCG Retail Analytics</title>
 <desc id="description">A data analytics workflow cleaning FMCG transactions, exploring sales trends, and presenting findings in Power BI.</desc>
 <style>
-text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.fg{fill:#c9d1d9}.dim{fill:#8b949e}.gold{fill:#e8b854}.cyan{fill:#79c0ff}.fade{animation:fade .45s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.fg{fill:#c9d1d9}.dim{fill:#8b949e}.gold{fill:#79c0ff}.cyan{fill:#79c0ff}.fade{animation:fade .45s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#79c0ff" stroke-opacity=".06"/></pattern></defs>
 <rect x="8" y="0" width="424" height="200" fill="#03040a"/><rect x="8" y="0" width="424" height="200" fill="url(#grid)"/>

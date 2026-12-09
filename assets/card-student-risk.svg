@@ -2,13 +2,13 @@
 <title id="title">Student Performance Risk Prediction</title>
 <desc id="description">Machine learning application using Random Forest with optional AI-powered educational guidance.</desc>
 <style>
-text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.fg{fill:#c9d1d9}.dim{fill:#8b949e}.gold{fill:#e8b854}.green{fill:#3fb950}.fade{animation:fade .45s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.fg{fill:#c9d1d9}.dim{fill:#8b949e}.gold{fill:#79c0ff}.green{fill:#3fb950}.fade{animation:fade .45s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#79c0ff" stroke-opacity=".06"/></pattern></defs>
 <rect x="8" y="0" width="424" height="200" fill="#03040a"/><rect x="8" y="0" width="424" height="200" fill="url(#grid)"/>
-<g class="fade"><path d="M24 12H398L414 28V188H40L24 172Z" fill="#e8b854" fill-opacity=".025" stroke="#79c0ff" stroke-opacity=".42"/><path d="M398 12L414 28" stroke="#79c0ff" stroke-width="2"/>
+<g class="fade"><path d="M24 12H398L414 28V188H40L24 172Z" fill="#79c0ff" fill-opacity=".025" stroke="#79c0ff" stroke-opacity=".42"/><path d="M398 12L414 28" stroke="#79c0ff" stroke-width="2"/>
 <text x="44" y="38" class="dim" font-size="10">SWYNEX / TASK 4</text><text x="44" y="65" class="gold" font-size="17" font-weight="700">Student Risk AI</text>
-<rect x="44" y="78" width="110" height="18" fill="#e8b854" fill-opacity=".06" stroke="#79c0ff" stroke-opacity=".6"/><text x="52" y="91" class="gold" font-size="10">MACHINE LEARNING</text>
+<rect x="44" y="78" width="110" height="18" fill="#79c0ff" fill-opacity=".06" stroke="#79c0ff" stroke-opacity=".6"/><text x="52" y="91" class="gold" font-size="10">MACHINE LEARNING</text>
 <text x="44" y="122" class="fg" font-size="12">Predicts academic risk with Random Forest</text><text x="44" y="141" class="fg" font-size="12">and optional AI-powered guidance.</text>
 <text x="44" y="170" class="dim" font-size="11">Python · Flask · scikit-learn · Groq</text><circle cx="390" cy="42" r="3" class="green"/></g>
 <path d="M8 0V200" fill="none" stroke="#79c0ff" stroke-opacity=".65"/>

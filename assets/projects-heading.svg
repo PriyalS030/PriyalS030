@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="95" viewBox="0 0 960 95" font-family="monospace">
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#a87936" stroke-opacity=".10"/>
+      <path d="M32 0H0V32" fill="none" stroke="#355f8c" stroke-opacity=".10"/>
     </pattern>
   </defs>
   <path d="M0 0H960V95H0Z" fill="#08090c"/>
   <path d="M0 0H960V95H0Z" fill="url(#grid)"/>
-  <path d="M8 0V95M952 0V95" fill="none" stroke="#755a2f"/>
-  <text x="47" y="37" fill="#ffe6ac" font-size="25" font-weight="700">~/projects</text>
-  <path d="M47 51H913" fill="none" stroke="#755a2f"/>
-  <path d="M47 51H185" fill="none" stroke="#edc46b"/>
+  <path d="M8 0V95M952 0V95" fill="none" stroke="#355f8c"/>
+  <text x="47" y="37" fill="#c6e8ff" font-size="25" font-weight="700">~/projects</text>
+  <path d="M47 51H913" fill="none" stroke="#355f8c"/>
+  <path d="M47 51H185" fill="none" stroke="#79c0ff"/>
   <text x="47" y="79" fill="#a8a094" font-size="16" font-weight="400">$ gh repo list PriyalS030</text>
 </svg>

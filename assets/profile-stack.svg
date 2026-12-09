@@ -2,7 +2,7 @@
 <title id="title">Tools and technologies</title>
 <desc id="description">Python, Pandas, Jupyter Notebook, Power BI, Power Query, DAX, scikit-learn, Random Forest, Flask, and Groq API.</desc>
 <style>
-text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.dim{fill:#8b949e}.fg{fill:#c9d1d9}.gold{fill:#e8b854}.green{fill:#3fb950}.cyan{fill:#79c0ff}.chip{fill:#e8b854;fill-opacity:.06;stroke:#e8b854;stroke-opacity:.55}.fade{animation:fade .4s ease-out both}@keyframes fade{from{opacity:0;transform:translateX(-5px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.dim{fill:#8b949e}.fg{fill:#c9d1d9}.gold{fill:#79c0ff}.green{fill:#3fb950}.cyan{fill:#79c0ff}.chip{fill:#79c0ff;fill-opacity:.06;stroke:#79c0ff;stroke-opacity:.55}.fade{animation:fade .4s ease-out both}@keyframes fade{from{opacity:0;transform:translateX(-5px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#79c0ff" stroke-opacity=".06"/></pattern></defs>
 <rect x="16" y="0" width="848" height="190" fill="#03040a"/><rect x="16" y="0" width="848" height="190" fill="url(#grid)"/>
