@@ -43,6 +43,16 @@ def apply_profile_colors(source: Path, destination: Path) -> None:
         elif stroke in COLOR_MAP:
             element.set("stroke", COLOR_MAP[stroke])
 
+        style = element.get("style")
+        if style:
+            for original, themed in COLOR_MAP.items():
+                style = style.replace(original, themed)
+            element.set("style", style)
+
+        if element.tag == f"{{{SVG_NAMESPACE}}}style" and element.text:
+            for original, themed in COLOR_MAP.items():
+                element.text = element.text.replace(original, themed)
+
         if fill == GRID_TOP:
             element.set("stroke", "#355f8c")
             element.set("stroke-width", "0.7")
