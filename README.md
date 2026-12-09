@@ -1,27 +1,28 @@
-# Hi, I'm Priyal Shukla
+<p align="center">
+	<img src="./assets/header.svg" width="100%" alt="Animated terminal header for Priyal Shukla, Python developer focused on data analytics and AI">
+</p>
 
-I build Python projects across data analytics, data preparation, and AI application development. This profile is where I share projects and work in progress.
+<p align="center">
+	<a href="https://github.com/PriyalS030"><img src="./assets/link-github.svg" width="20%" alt="GitHub profile"></a>
+	<a href="https://github.com/PriyalS030?tab=repositories"><img src="./assets/link-portfolio.svg" width="20%" alt="Browse projects"></a>
+</p>
 
-## Focus
+<p align="center"><img src="./assets/links.svg" width="100%" alt="Profile links"></p>
+<p align="center"><img src="./assets/stats-heading.svg" width="100%" alt="Areas of focus"></p>
+<p align="center"><img src="./assets/profile-stats.svg" width="100%" alt="Data analytics, machine learning, and AI project focus"></p>
+<p align="center"><img src="./assets/contribution-city-heading.svg" width="100%" alt="GitHub contribution graph"></p>
+<p align="center"><img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Animated 3D GitHub contribution graph"></p>
+<p align="center"><img src="./assets/projects-heading.svg" width="100%" alt="Featured projects"></p>
 
-- Preparing and analyzing real-world datasets
-- Exploring practical AI and model integrations
-- Building projects that turn ideas into usable tools
+<p align="center">
+	<a href="https://github.com/PriyalS030/SWYNEX-Final-AI-Application"><img src="./assets/card-student-risk.svg" width="49%" alt="Student Performance Risk Prediction, a machine-learning app with optional AI guidance"></a>
+	<a href="https://github.com/PriyalS030/SWYNEX-Final-Data-Analytics-Project"><img src="./assets/card-fmcg-analytics.svg" width="49%" alt="FMCG retail cleaning, analysis, and Power BI dashboard"></a>
+</p>
+<p align="center">
+	<a href="https://github.com/PriyalS030/FinTrust"><img src="./assets/card-fintrust.svg" width="49%" alt="FinTrust, a trust-based lending manager"></a>
+	<a href="https://github.com/PriyalS030/SWYNEX-Interactive-Dashboard"><img src="./assets/card-powerbi.svg" width="49%" alt="Interactive Power BI dashboard for FMCG retail analytics"></a>
+</p>
 
-## Featured Projects
-
-| Project | What it is |
-| --- | --- |
-| [SWYNEX Final AI Application](https://github.com/PriyalS030/SWYNEX-Final-AI-Application) | A Python AI application developed as the final stage of my SWYNEX project work. |
-| [SWYNEX Data Analytics Project](https://github.com/PriyalS030/SWYNEX-Final-Data-Analytics-Project) | A data analytics project built with Jupyter Notebook. |
-| [SWYNEX Data Cleaning & Preparation](https://github.com/PriyalS030/SWYNEX-Data-Cleaning-Preparation) | FMCG retail dataset preparation using Python and Pandas. |
-| [FinTrust](https://github.com/PriyalS030/FinTrust) | A trust-based lending manager. |
-| [SWYNEX Interactive Dashboard](https://github.com/PriyalS030/SWYNEX-Interactive-Dashboard) | An interactive dashboard project. |
-
-## Tools
-
-`Python` `Pandas` `Jupyter Notebook` `Data Analytics` `AI/ML`
-
-## Find Me
-
-[GitHub](https://github.com/PriyalS030) · [Browse all repositories](https://github.com/PriyalS030?tab=repositories)
+<p align="center"><img src="./assets/stack-heading.svg" width="100%" alt="Tools and technologies"></p>
+<p align="center"><img src="./assets/profile-stack.svg" width="100%" alt="Python, Pandas, Jupyter, Power BI, scikit-learn, Flask, Random Forest, and Groq API"></p>
+<p align="center"><img src="./assets/footer.svg" width="100%" alt="Profile footer"></p>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200" role="img" aria-labelledby="title description">
+<title id="title">FMCG Retail Analytics</title>
+<desc id="description">A data analytics workflow cleaning FMCG transactions, exploring sales trends, and presenting findings in Power BI.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.fg{fill:#c9d1d9}.dim{fill:#8b949e}.gold{fill:#e8b854}.cyan{fill:#79c0ff}.fade{animation:fade .45s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#79c0ff" stroke-opacity=".06"/></pattern></defs>
+<rect x="8" y="0" width="424" height="200" fill="#03040a"/><rect x="8" y="0" width="424" height="200" fill="url(#grid)"/>
+<g class="fade"><path d="M24 12H398L414 28V188H40L24 172Z" fill="#79c0ff" fill-opacity=".025" stroke="#79c0ff" stroke-opacity=".42"/><path d="M398 12L414 28" stroke="#79c0ff" stroke-width="2"/>
+<text x="44" y="38" class="dim" font-size="10">SWYNEX / DATA ANALYTICS</text><text x="44" y="65" class="cyan" font-size="17" font-weight="700">FMCG Retail Analytics</text>
+<rect x="44" y="78" width="104" height="18" fill="#79c0ff" fill-opacity=".06" stroke="#79c0ff" stroke-opacity=".6"/><text x="52" y="91" class="cyan" font-size="10">DATA PIPELINE</text>
+<text x="44" y="122" class="fg" font-size="12">Cleans sales data, explores trends, and</text><text x="44" y="141" class="fg" font-size="12">turns findings into a Power BI dashboard.</text>
+<text x="44" y="170" class="dim" font-size="11">Python · Pandas · Power BI · DAX</text><circle cx="390" cy="42" r="3" class="cyan"/></g>
+<path d="M8 0V200" fill="none" stroke="#79c0ff" stroke-opacity=".65"/>
+</svg>

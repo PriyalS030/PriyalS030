@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200" role="img" aria-labelledby="title description">
+<title id="title">FinTrust</title>
+<desc id="description">A trust-based lending manager.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.fg{fill:#c9d1d9}.dim{fill:#8b949e}.gold{fill:#e8b854}.green{fill:#3fb950}.fade{animation:fade .45s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#3fb950" stroke-opacity=".06"/></pattern></defs>
+<rect x="8" y="0" width="424" height="200" fill="#03040a"/><rect x="8" y="0" width="424" height="200" fill="url(#grid)"/>
+<g class="fade"><path d="M24 12H398L414 28V188H40L24 172Z" fill="#3fb950" fill-opacity=".025" stroke="#3fb950" stroke-opacity=".42"/><path d="M398 12L414 28" stroke="#3fb950" stroke-width="2"/>
+<text x="44" y="38" class="dim" font-size="10">INDEPENDENT PROJECT</text><text x="44" y="65" class="green" font-size="17" font-weight="700">FinTrust</text>
+<rect x="44" y="78" width="116" height="18" fill="#3fb950" fill-opacity=".06" stroke="#3fb950" stroke-opacity=".6"/><text x="52" y="91" class="green" font-size="10">TRUST-BASED FINANCE</text>
+<text x="44" y="126" class="fg" font-size="12">A trust-based lending manager.</text>
+<text x="44" y="170" class="dim" font-size="11">Explore the project on GitHub</text><circle cx="390" cy="42" r="3" class="green"/></g>
+<path d="M8 0V200" fill="none" stroke="#3fb950" stroke-opacity=".65"/>
+</svg>
